@@ -1,6 +1,6 @@
 import { render, screen, fireEvent } from "@testing-library/react";
 import { describe, it, expect } from "vitest";
-import LoginControls from "../components/LoginControls";
+import LoginControls from "../components/LoginControls/LoginControls";
 import { AuthProvider } from "../auth/AuthProvider";
 
 describe("LoginControls", () => {

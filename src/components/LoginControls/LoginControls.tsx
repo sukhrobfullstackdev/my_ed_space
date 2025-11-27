@@ -1,4 +1,4 @@
-import { useAuth } from "../auth/useAuth";
+import { useAuth } from "../../auth/useAuth";
 
 export default function LoginControls() {
   const { isLoggedIn, login, logout } = useAuth();

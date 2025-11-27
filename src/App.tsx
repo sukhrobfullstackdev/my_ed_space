@@ -1,6 +1,6 @@
-import LoginControls from "./components/LoginControls";
-import ProtectedVideo from "./components/ProtectedVideo";
-import EventList from "./components/EventList";
+import LoginControls from "./components/LoginControls/LoginControls";
+import ProtectedVideo from "./components/ProtectedVideo/ProtectedVideo";
+import EventList from "./components/EventList/EventList";
 import { useAuth } from "./auth/useAuth";
 
 export default function App() {

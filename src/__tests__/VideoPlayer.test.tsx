@@ -1,6 +1,6 @@
 import { render, screen, fireEvent, act } from "@testing-library/react";
 import { describe, it, beforeEach, expect } from "vitest";
-import VideoPlayer from "../components/VideoPlayer";
+import VideoPlayer from "../components/VideoPlayer/VideoPlayer";
 import { AuthProvider } from "../auth/AuthProvider";
 import { Tracker } from "../tracker/TrackerService";
 

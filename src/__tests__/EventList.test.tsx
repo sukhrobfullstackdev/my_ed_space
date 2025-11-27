@@ -1,6 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import { describe, it, expect } from "vitest";
-import EventList from "../components/EventList";
+import EventList from "../components/EventList/EventList";
 import { Tracker } from "../tracker/TrackerService";
 import { AuthProvider } from "../auth/AuthProvider";
 

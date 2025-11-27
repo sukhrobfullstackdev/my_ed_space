@@ -1,7 +1,7 @@
 import React from "react";
 import { render, screen } from "@testing-library/react";
 import { describe, it, expect } from "vitest";
-import ProtectedVideo from "../components/ProtectedVideo";
+import ProtectedVideo from "../components/ProtectedVideo/ProtectedVideo";
 import { AuthProvider } from "../auth/AuthProvider";
 
 describe("ProtectedVideo", () => {
